@@ -17,7 +17,7 @@
   
   <!-- Repository badges -->
   <a href="https://github.com/ishandutta2007/Awesome-PTO-Leave-Tracking/stargazers">
-    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-PTO-Leave-Tracking?style=flat-square&logo=github&color=gold" alt="GitHub Stars"/>
+    <img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-PTO-Leave-Tracking?style=flat-square&logo=github&color=gold" alt="GitHub_Stars"/>
   </a>
   <a href="https://github.com/ishandutta2007/Awesome-PTO-Leave-Tracking/network/members">
     <img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-PTO-Leave-Tracking?style=flat-square&logo=github&color=blue" alt="GitHub Forks"/>
@@ -99,20 +99,20 @@ Buyers choose based on whether they need leave as part of a full HR/payroll suit
 
 ## 🔓 Open-Source GitHub Projects
 
-| Project | Stars | Description |
+| Project | GitHub_Stars | Description |
 |---------|-------|-------------|
 | **[Horilla HR](https://github.com/horilla/horilla-hr)** ![GitHub Repo stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social) | 1,555 ⭐ | The highest-ranked open-source leave management option in independent 2026 comparisons (8.0/10). Full HRMS with **leave policy enforcement, approvals, and balance tracking** built into a self-hosted platform (LGPL-2.1). Supports Docker deployment, REST API, LDAP, and mobile apps. Leave module covers request submission, multi-stage approval, and accrual balances. **Best for**: organizations wanting leave tracking as part of a complete HR suite rather than a standalone tool. |
 | **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)** ![GitHub Repo stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social) | 1,046 ⭐ | Long-standing absence management application for small and medium businesses (Node.js + Express + SQLite). Supports custom leave types, calendar/team/list views, and Google Calendar/Outlook integrations. REST API, Passport.js authentication, optional Redis session storage. **Best for**: teams wanting a proven, lightweight solution with minimal dependencies. |
 | **[Vacal](https://github.com/larinam/vacal)** ![GitHub Repo stars](https://img.shields.io/github/stars/larinam/vacal?style=social) | 8 ⭐ | Absence tracking system (FastAPI + MongoDB + React) focused on **calendar-based scheduling**. Supports team hierarchies, scheduled departures with prorated allowances, absence history with timestamps, and **read-only iCalendar feeds** for Google Calendar subscription. **Best for**: teams wanting a visual absence calendar with external calendar integration and a modern API-first stack. |
 | **[StaffPortal](https://github.com/sarmakska/staff-portal)** ![GitHub Repo stars](https://img.shields.io/github/stars/sarmakska/staff-portal?style=social) | 2 ⭐ | Modern self-hosted HR and workforce platform (Next.js + Supabase + Tailwind) with a dedicated **leave module**: multi-step approval with PDF certificates, leave withdrawal with balance reversal, **monthly accruals with carry-forward caps**, and an immutable audit log. Built for small-to-medium organizations that want to own their staff data. **Best for**: teams comfortable managing a Supabase deployment who want a clean, forkable codebase. |
 
-*Table sorted by GitHub stars (descending). Star badges link to each repo's stargazers page.* 📊
+*Table sorted by GitHub_Stars (descending). Stars_Badges link to each repo's stargazers page.* 📊
 
 ---
 
 ### 💪 Additional Strong Open-Source Options
 
-*The following projects are notable but their public GitHub repositories could not be verified for star counts at publication time.*
+*The following projects are notable but their public GitHub repositories could not be verified for Stars_Counts at publication time.*
 
 - **WP-HR Manager** 🌐 — Free WordPress plugin (forked from WP ERP) providing leave/holiday management with half-day support, multiple leave policies, and holiday calendars. No per-employee fees; self-hosted on WordPress.
 - **FlyHR** 🪰 — WordPress plugin with **double-entry ledger** for leave balances (every entitlement, deduction, and refund is a traceable entry), multi-attribute policies, two-tier approval, and REST endpoints. GPL licensed.
