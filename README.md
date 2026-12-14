@@ -1,2 +1,99 @@
 # Awesome-PTO-Leave-Tracking
 
+# Top PTO & Leave Tracking Ecosystem
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+*Focused on Time-Off Requests, Accrual Balances & Self-Hosted Leave Management*  
+**Last updated: March 2026**
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **PTO & Leave Tracking**. These tools help organizations manage vacation, sick leave, and other absences—handling requests, approvals, accrual calculations, and team calendars—without the back-and-forth of spreadsheets and email threads.
+
+**Examples** include Rippling Time Off, Calamari, LeaveBoard, Timetastic, Vacation Tracker, AttendanceBot, PurelyHR, BambooHR Time Off, Gusto PTO, Pause, and their open-source equivalents (the category leaders and notable projects).
+
+**Open-source emphasis**: This category has a **genuine open-source presence**, though most projects are modules within broader HRMS platforms rather than dedicated leave-tracking tools. **Horilla HR** leads independent rankings for open-source leave management, with policy enforcement, approvals, and balance tracking built into a full HR suite . **StaffPortal** and **Vacal** offer focused, self-hosted absence tracking with modern stacks . **TimeOff.Management** is a long-standing, lightweight option for small businesses . The gap versus SaaS is polish and mobile experience—no open-source project matches Timetastic's simplicity or Calamari's deep integrations out of the box.
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+## Table of Contents
+- [SaaS/Hosted Platforms](#saas-hosted-platforms)
+- [Open-Source GitHub Projects](#open-source-github-projects)
+- [How to Contribute](#how-to-contribute)
+- [Disclaimer](#disclaimer)
+
+## SaaS/Hosted Platforms
+
+- **[Rippling Time Off](https://www.rippling.com/)**  
+  Time-off management integrated into Rippling's unified HR, IT, and finance platform; policies, approvals, and balances sync directly with payroll and headcount data.
+
+- **[Calamari](https://www.calamari.io/)**  
+  Leave management with deep integrations into Slack, Google Workspace, and project tools; supports multi-stage approvals, accrual rules, and team calendars.
+
+- **[LeaveBoard](https://leaveboard.com/)**  
+  Simple leave tracking for SMBs with a clean interface, approval workflows, and absence calendars; free tier available for small teams.
+
+- **[Timetastic](https://timetastic.co.uk/)**  
+  The benchmark for simplicity in leave tracking—no complex configuration, just a wall chart for who's off and when. Popular with small teams that want zero training overhead.
+
+- **[Vacation Tracker](https://vacationtracker.io/)**  
+  Slack and Teams-native leave tracking; employees request time off directly within their communication tools, with automatic balance updates.
+
+- **[AttendanceBot](https://www.attendancebot.com/)**  
+  Slack and Teams-based attendance and leave tracking; commands like `/pto` handle requests and approvals without leaving the chat interface.
+
+- **[PurelyHR](https://www.purelyhr.com/)**  
+  HR platform with time-off tracking, accrual management, and absence reporting; positioned for SMBs wanting an all-in-one HR toolkit.
+
+- **[BambooHR Time Off](https://www.bamboohr.com/)**  
+  Leave tracking within BambooHR's HRIS; balances, requests, and approvals integrate with the broader employee record and payroll exports.
+
+- **[Gusto PTO](https://gusto.com/)**  
+  PTO tracking integrated into Gusto's payroll platform; policies and balances sync with pay runs for automatic deduction and accrual.
+
+- **[Pause](https://www.pause.com/)**  
+  Leave management focused on simplicity and team visibility; positioned as a lightweight alternative to full HR suites.
+
+## Open-Source GitHub Projects
+
+- **[Horilla HR](https://github.com/horilla/horilla-hr)**  
+  The highest-ranked open-source leave management option in independent 2026 comparisons (8.0/10) . Full HRMS with **leave policy enforcement, approvals, and balance tracking** built into a self-hosted platform (LGPL-2.1). Supports Docker deployment, REST API, LDAP, and mobile apps. Leave module covers request submission, multi-stage approval, and accrual balances . **Best for**: organizations wanting leave tracking as part of a complete HR suite rather than a standalone tool.
+
+- **[StaffPortal](https://github.com/sarmakska/staff-portal)**  
+  Modern self-hosted HR and workforce platform (Next.js + Supabase + Tailwind) with a dedicated **leave module**: multi-step approval with PDF certificates, leave withdrawal with balance reversal, **monthly accruals with carry-forward caps**, and an immutable audit log. Built for small-to-medium organizations that want to own their staff data . **Best for**: teams comfortable managing a Supabase deployment who want a clean, forkable codebase.
+
+- **[Vacal](https://github.com/larinam/vacal)**  
+  Absence tracking system (FastAPI + MongoDB + React) focused on **calendar-based scheduling**. Supports team hierarchies, scheduled departures with prorated allowances, absence history with timestamps, and **read-only iCalendar feeds** for Google Calendar subscription . **Best for**: teams wanting a visual absence calendar with external calendar integration and a modern API-first stack.
+
+- **[TimeOff.Management](https://github.com/timeoff-management/timeoff-management-application)**  
+  Long-standing absence management application for small and medium businesses (Node.js + Express + SQLite). Supports custom leave types, calendar/team/list views, and Google Calendar/Outlook integrations. REST API, Passport.js authentication, optional Redis session storage . **Best for**: teams wanting a proven, lightweight solution with minimal dependencies.
+
+### Additional Strong Open-Source Options
+
+- **WP-HR Manager** — Free WordPress plugin (forked from WP ERP) providing leave/holiday management with half-day support, multiple leave policies, and holiday calendars. No per-employee fees; self-hosted on WordPress .
+- **FlyHR** — WordPress plugin with **double-entry ledger** for leave balances (every entitlement, deduction, and refund is a traceable entry), multi-attribute policies, two-tier approval, and REST endpoints. GPL licensed .
+- **Euron Open HRMS** — MIT-licensed multi-tenant HRMS with leave types, configurable rules (monthly allowances, carry-over, minimum coverage), and approvals by reporting line. Terraform deployment to AWS .
+- **JantaHR** — AGPL-3.0 HR and payroll for India with 8 leave types, accrual/carry-forward/encashment, geo-fenced check-in, and Android app. Self-host free on Supabase .
+- **Timely (Full-Stack PTO Management)** — React + FastAPI PTO workspace with request creation, approval/rejection, team calendar, reporting, and admin policy tools. Seeded demo data for evaluation .
+
+**Frameworks for building custom systems**: For **leave tracking within a full HR suite**, **Horilla HR** is the highest-ranked open-source option with policy enforcement and mobile apps . For **a modern, forkable standalone platform** with accruals and audit trails, **StaffPortal** provides a clean Next.js/Supabase foundation . For **calendar-first absence visualization** with external calendar feeds, **Vacal** offers team hierarchies and iCal subscriptions . For **a proven lightweight application** with minimal infrastructure, **TimeOff.Management** requires only Node.js and SQLite . For **WordPress-based teams**, **WP-HR Manager** or **FlyHR** integrate leave tracking into an existing site . None match Timetastic's zero-configuration simplicity or Calamari's integration depth out of the box.
+
+## How to Contribute
+
+1. Fork the repo.
+2. Add/edit entries in `README.md` (follow existing format).
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+4. Submit PR with a short explanation.
+
+Star the repo if you find it useful!
+
+## Disclaimer
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+- **Open-source leave tracking is often a module, not a standalone product**: Horilla, Euron, and JantaHR are full HRMS platforms where leave is one feature among attendance, payroll, and onboarding . StaffPortal, Vacal, and TimeOff.Management are more focused on absence tracking specifically .
+- **Accrual and carry-forward logic varies significantly**: StaffPortal implements idempotent monthly accruals with carry-forward caps and a tested pure helper for year-end rollover . FlyHR uses a double-entry ledger for auditability . Simpler tools may use a counter that increments and decrements without a traceable ledger.
+- **Self-hosting requires operational ownership**: Server management, backups, security patching, and database maintenance are your responsibility. Horilla and StaffPortal provide Docker deployment paths , but production operations still require attention.
+- **Licensing varies**: Horilla is LGPL-2.1 , StaffPortal license should be verified on its repository, Vacal license should be verified , TimeOff.Management license should be verified , FlyHR is GPL , Euron is MIT , JantaHR is AGPL-3.0 . AGPL may have implications for hosted service distribution.
+
+---
+
+**Made for HR administrators, operations managers, and developers evaluating PTO and leave tracking infrastructure.**  
+Let's make leave management more open, accrual-honest, and operationally transparent.
